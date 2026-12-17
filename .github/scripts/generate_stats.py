@@ -17,7 +17,7 @@ query($login: String!) {
     repositoriesContributedTo(first: 1, contributionTypes: [COMMIT, ISSUE, PULL_REQUEST, REPOSITORY]) {
       totalCount
     }
-    repositories(first: 100, ownerAffiliations: OWNER, isFork: false) {
+    repositories(first: 100, ownerAffiliations: OWNER) {
       nodes { stargazerCount }
     }
   }
@@ -42,7 +42,7 @@ display_name = html.escape((u["name"] or USERNAME).split()[0])
 
 rows = [
     ("Total Stars Earned:", stars, "#fbbf24"),
-    ("Total Commits (1y):", commits, "#34d399"),
+    ("Total Commits:", commits, "#34d399"),
     ("Total PRs:", prs, "#60a5fa"),
     ("Total Issues:", issues, "#f87171"),
     ("Contributed to:", contribs_to, "#a78bfa"),
@@ -60,7 +60,7 @@ svg = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 185" width="4
   <circle cx="340" cy="98" r="46" fill="none" stroke="#1e293b" stroke-width="8"/>
   <circle cx="340" cy="98" r="46" fill="none" stroke="#fbbf24" stroke-width="8" stroke-dasharray="289" stroke-dashoffset="48" stroke-linecap="round" transform="rotate(-90 340 98)"/>
   <text x="340" y="96" fill="#f8fafc" font-size="22" font-family="Segoe UI,Ubuntu,sans-serif" font-weight="700" text-anchor="middle">{total}</text>
-  <text x="340" y="114" fill="#94a3b8" font-size="10.5" font-family="Segoe UI,Ubuntu,sans-serif" text-anchor="middle">1y contribs</text>
+  <text x="340" y="114" fill="#94a3b8" font-size="10.5" font-family="Segoe UI,Ubuntu,sans-serif" text-anchor="middle">contribs</text>
 </svg>'''
 Path("dist").mkdir(exist_ok=True)
 Path("dist/stats.svg").write_text(svg, encoding="utf-8")
