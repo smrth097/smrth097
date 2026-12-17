@@ -2,7 +2,7 @@ name: Generate One Piece Contribution Grid
 
 on:
   schedule:
-    - cron: "0 0 * * *"
+    - cron: "0 * * * *"
   workflow_dispatch:
   push:
     branches:
@@ -20,10 +20,11 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 .github/scripts/generate_onepiece_grid.py
+          python3 .github/scripts/generate_stats.py
       - name: Push SVG to output branch
         run: |
           mkdir -p /tmp/onepiece_out
-          cp dist/onepiece_contrib.svg /tmp/onepiece_out/
+          cp dist/onepiece_contrib.svg dist/stats.svg /tmp/onepiece_out/
           cd /tmp/onepiece_out
           git init --object-format=sha1 -b output
           git config user.name "github-actions[bot]"

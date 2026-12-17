@@ -56,7 +56,7 @@
 
 <br /><br />
 
-<img src="https://github-readme-stats.vercel.app/api?username=smrth097&show_icons=true&theme=gruvbox&hide_border=true&bg_color=0d1117&title_color=FBBF24&icon_color=34D399&text_color=e2e8f0" height="165" alt="GitHub Stats" />
+<img src="https://raw.githubusercontent.com/smrth097/smrth097/output/stats.svg" height="165" alt="GitHub Stats" />
 <img src="https://streak-stats.demolab.com?user=smrth097&theme=tokyonight&hide_border=true&background=0d1117&ring=FBBF24&fire=F87171&currStreakLabel=FBBF24" height="165" alt="GitHub Streak" />
 
 
