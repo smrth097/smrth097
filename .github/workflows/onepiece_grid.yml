@@ -16,10 +16,14 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Generate One Piece SVG
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Generate SVGs
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python3 .github/scripts/generate_onepiece_grid.py
+        run: |
+          python3 .github/scripts/generate_onepiece_grid.py
           python3 .github/scripts/generate_stats.py
       - name: Push SVG to output branch
         run: |
