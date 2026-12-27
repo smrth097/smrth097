@@ -54,9 +54,8 @@
 
 <img src="https://raw.githubusercontent.com/smrth097/smrth097/output/onepiece_contrib.svg?v=2" width="100%" alt="One Piece Contribution Grid" />
 
-<br /><br />
 
-<img src="https://raw.githubusercontent.com/smrth097/smrth097/output/stats.svg?v=3" height="165" alt="GitHub Stats" />
+<img src="https://raw.githubusercontent.com/smrth097/smrth097/output/stats.svg?v=4" height="165" alt="GitHub Stats" />
 <img src="https://raw.githubusercontent.com/smrth097/smrth097/output/streak.svg" height="165" alt="GitHub Streak" />
 
 
