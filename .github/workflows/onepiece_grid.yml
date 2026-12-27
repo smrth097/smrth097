@@ -28,7 +28,7 @@ jobs:
       - name: Push SVG to output branch
         run: |
           mkdir -p /tmp/onepiece_out
-          cp dist/onepiece_contrib.svg dist/stats.svg /tmp/onepiece_out/
+          cp dist/onepiece_contrib.svg dist/stats.svg dist/streak.svg /tmp/onepiece_out/
           cd /tmp/onepiece_out
           git init --object-format=sha1 -b output
           git config user.name "github-actions[bot]"

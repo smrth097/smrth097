@@ -56,8 +56,8 @@
 
 <br /><br />
 
-<img src="https://raw.githubusercontent.com/smrth097/smrth097/output/stats.svg?v=2" height="165" alt="GitHub Stats" />
-<img src="https://streak-stats.demolab.com?user=smrth097&theme=tokyonight&hide_border=true&background=0d1117&ring=FBBF24&fire=F87171&currStreakLabel=FBBF24" height="165" alt="GitHub Streak" />
+<img src="https://raw.githubusercontent.com/smrth097/smrth097/output/stats.svg?v=3" height="165" alt="GitHub Stats" />
+<img src="https://raw.githubusercontent.com/smrth097/smrth097/output/streak.svg" height="165" alt="GitHub Streak" />
 
 
 </div>
